@@ -1,0 +1,134 @@
+{
+  "common": {
+    "signOut": "Sign Out",
+    "emergency": "Emergency",
+    "loading": "Loading...",
+    "redirecting": "Redirecting...",
+    "welcome": "Welcome",
+    "goodMorning": "Good Morning",
+    "goodAfternoon": "Good Afternoon",
+    "goodEvening": "Good Evening",
+    "howFeeling": "How are you feeling today?",
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "confirm": "Confirm",
+    "close": "Close"
+  },
+  "languages": {
+    "english": "English",
+    "hindi": "हिंदी",
+    "punjabi": "ਪੰਜਾਬੀ"
+  },
+  "navigation": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "symptoms": "Symptoms",
+    "appointments": "Appointments",
+    "medicines": "Medicines",
+    "reminders": "Reminders",
+    "records": "Records",
+    "video": "Video",
+    "voice": "Voice",
+    "features": "Features",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "dashboard": {
+    "quickStats": {
+      "nextAppointment": "Next Appointment",
+      "medicineDue": "Medicine Due",
+      "healthScore": "Health Score"
+    },
+    "quickActions": {
+      "title": "Quick Actions",
+      "symptomCheck": "Symptom Check",
+      "bookAppointment": "Book Appointment",
+      "findMedicine": "Find Medicine",
+      "videoCall": "Video Call",
+      "descriptions": {
+        "aiHealthAssessment": "AI health assessment",
+        "scheduleWithDoctor": "Schedule with doctor",
+        "checkAvailability": "Check availability",
+        "connectNow": "Connect now"
+      }
+    },
+    "medicineReminders": {
+      "title": "Today's Medicine",
+      "noReminders": "No medicine reminders for today"
+    },
+    "emergencyCall": "Emergency Call"
+  },
+  "hero": {
+    "tagline": "Bringing Healthcare to Rural Nabha",
+    "title": "Healthcare Access for Every Village",
+    "description": "Connecting 173 villages around Nabha with quality healthcare through telemedicine, digital records, and real-time medicine tracking.",
+    "patientDashboard": "Patient Dashboard",
+    "doctorDashboard": "Doctor Dashboard"
+  },
+  "features": {
+    "keyFeatures": "Key Features",
+    "completeHealthcare": "Complete Healthcare Solutions",
+    "ruralOptimized": "Designed specifically for rural areas with limited connectivity and infrastructure",
+    "videoConsultations": {
+      "title": "Video Consultations",
+      "description": "Connect with doctors instantly through secure video calls, even with low bandwidth"
+    },
+    "digitalRecords": {
+      "title": "Digital Health Records",
+      "description": "Access your medical history offline and sync when connected"
+    },
+    "medicineTracker": {
+      "title": "Medicine Tracker",
+      "description": "Real-time updates on medicine availability at local pharmacies"
+    },
+    "aiSymptomChecker": {
+      "title": "AI Symptom Checker",
+      "description": "Get preliminary health insights optimized for rural connectivity"
+    }
+  },
+  "stats": {
+    "villagesServed": "Villages Served",
+    "doctorsAvailable": "Doctors Available",
+    "responseTime": "Response Time"
+  },
+  "challenge": {
+    "title": "The Challenge",
+    "addressingCrisis": "Addressing Rural Healthcare Crisis",
+    "currentSituation": "Current Situation",
+    "ourSolution": "Our Solution",
+    "problems": {
+      "limitedDoctors": "Only 11 doctors for 23 sanctioned posts",
+      "villagesWithoutCare": "173 villages without adequate healthcare",
+      "longTravelTimes": "Long travel times for basic medical care"
+    },
+    "solutions": {
+      "instantTelemedicine": "Instant telemedicine consultations",
+      "offlineRecords": "Offline-capable digital health records",
+      "medicineTracking": "Real-time medicine availability tracking"
+    }
+  },
+  "cta": {
+    "title": "Ready to Transform Rural Healthcare?",
+    "description": "Join thousands of patients and healthcare providers already using RuralCare",
+    "downloadApp": "Download App",
+    "learnMore": "Learn More"
+  },
+  "footer": {
+    "projectTag": "Smart India Hackathon 2024 Project",
+    "tagline": "Bringing healthcare to rural Nabha and beyond"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "markAsRead": "Mark as read",
+    "noNotifications": "No notifications"
+  },
+  "toasts": {
+    "logoutSuccess": "Logged out successfully",
+    "logoutError": "Error logging out",
+    "tryAgain": "Please try again.",
+    "emergencyInitiated": "Emergency call initiated",
+    "callingEmergency": "Calling emergency services..."
+  }
+}

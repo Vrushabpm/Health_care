@@ -1,0 +1,16 @@
+project_id = "tsnbzmukdqzjhnavesaz"
+
+[functions.ai-symptom-checker]
+verify_jwt = true
+
+[functions.video-consultation]
+verify_jwt = true
+
+[functions.appointment-manager]
+verify_jwt = true
+
+[functions.medicine-tracker]
+verify_jwt = false
+
+[functions.medical-records]
+verify_jwt = true

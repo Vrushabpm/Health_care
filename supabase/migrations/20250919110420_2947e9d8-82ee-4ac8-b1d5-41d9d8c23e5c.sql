@@ -1,0 +1,3 @@
+-- Create doctor entry for existing doctor user
+INSERT INTO doctors (user_id, qualification, specialization, license_number, is_available, consultation_fee, experience_years, working_hours) VALUES
+('d356c93d-f0f9-44da-a151-e4f49b42b6d3', 'MBBS, MD (General Medicine)', 'General Medicine', 'DMC-12345', true, 500, 8, '{"monday": {"start": "09:00", "end": "17:00"}, "tuesday": {"start": "09:00", "end": "17:00"}, "wednesday": {"start": "09:00", "end": "17:00"}, "thursday": {"start": "09:00", "end": "17:00"}, "friday": {"start": "09:00", "end": "17:00"}, "saturday": {"start": "09:00", "end": "13:00"}}');

@@ -1,0 +1,134 @@
+{
+  "common": {
+    "signOut": "साइन आउट",
+    "emergency": "आपातकाल",
+    "loading": "लोड हो रहा है...",
+    "redirecting": "रीडायरेक्ट हो रहा है...",
+    "welcome": "स्वागत है",
+    "goodMorning": "सुप्रभात",
+    "goodAfternoon": "शुभ दोपहर",
+    "goodEvening": "शुभ संध्या",
+    "howFeeling": "आज आप कैसा महसूस कर रहे हैं?",
+    "save": "सेव करें",
+    "cancel": "रद्द करें",
+    "edit": "संपादित करें",
+    "delete": "हटाएं",
+    "confirm": "पुष्टि करें",
+    "close": "बंद करें"
+  },
+  "languages": {
+    "english": "English",
+    "hindi": "हिंदी",
+    "punjabi": "ਪੰਜਾਬੀ"
+  },
+  "navigation": {
+    "home": "होम",
+    "dashboard": "डैशबोर्ड",
+    "symptoms": "लक्षण",
+    "appointments": "अपॉइंटमेंट",
+    "medicines": "दवाइयां",
+    "reminders": "रिमाइंडर",
+    "records": "रिकॉर्ड",
+    "video": "वीडियो",
+    "voice": "आवाज",
+    "features": "फीचर्स",
+    "about": "हमारे बारे में",
+    "contact": "संपर्क"
+  },
+  "dashboard": {
+    "quickStats": {
+      "nextAppointment": "अगली अपॉइंटमेंट",
+      "medicineDue": "दवा लेने का समय",
+      "healthScore": "स्वास्थ्य स्कोर"
+    },
+    "quickActions": {
+      "title": "त्वरित कार्य",
+      "symptomCheck": "लक्षण जांच",
+      "bookAppointment": "अपॉइंटमेंट बुक करें",
+      "findMedicine": "दवा खोजें",
+      "videoCall": "वीडियो कॉल",
+      "descriptions": {
+        "aiHealthAssessment": "AI स्वास्थ्य मूल्यांकन",
+        "scheduleWithDoctor": "डॉक्टर के साथ शेड्यूल करें",
+        "checkAvailability": "उपलब्धता जांचें",
+        "connectNow": "अब कनेक्ट करें"
+      }
+    },
+    "medicineReminders": {
+      "title": "आज की दवाइयां",
+      "noReminders": "आज कोई दवा रिमाइंडर नहीं"
+    },
+    "emergencyCall": "आपातकालीन कॉल"
+  },
+  "hero": {
+    "tagline": "ग्रामीण नाभा में स्वास्थ्य सेवा लाना",
+    "title": "हर गांव के लिए स्वास्थ्य सेवा की पहुंच",
+    "description": "टेलीमेडिसिन, डिजिटल रिकॉर्ड और रियल-टाइम दवा ट्रैकिंग के माध्यम से नाभा के आसपास के 173 गांवों को गुणवत्तापूर्ण स्वास्थ्य सेवा से जोड़ना।",
+    "patientDashboard": "मरीज़ डैशबोर्ड",
+    "doctorDashboard": "डॉक्टर डैशबोर्ड"
+  },
+  "features": {
+    "keyFeatures": "मुख्य विशेषताएं",
+    "completeHealthcare": "संपूर्ण स्वास्थ्य सेवा समाधान",
+    "ruralOptimized": "सीमित कनेक्टिविटी और बुनियादी ढांचे वाले ग्रामीण क्षेत्रों के लिए विशेष रूप से डिज़ाइन किया गया",
+    "videoConsultations": {
+      "title": "वीडियो परामर्श",
+      "description": "कम बैंडविड्थ के साथ भी सुरक्षित वीडियो कॉल के माध्यम से डॉक्टरों से तुरंत जुड़ें"
+    },
+    "digitalRecords": {
+      "title": "डिजिटल स्वास्थ्य रिकॉर्ड",
+      "description": "अपने चिकित्सा इतिहास को ऑफलाइन एक्सेस करें और कनेक्ट होने पर सिंक करें"
+    },
+    "medicineTracker": {
+      "title": "दवा ट्रैकर",
+      "description": "स्थानीय फार्मेसियों में दवा की उपलब्धता पर रियल-टाइम अपडेट"
+    },
+    "aiSymptomChecker": {
+      "title": "AI लक्षण जांचकर्ता",
+      "description": "ग्रामीण कनेक्टिविटी के लिए अनुकूलित प्रारंभिक स्वास्थ्य अंतर्दृष्टि प्राप्त करें"
+    }
+  },
+  "stats": {
+    "villagesServed": "सेवा प्राप्त गांव",
+    "doctorsAvailable": "उपलब्ध डॉक्टर",
+    "responseTime": "प्रतिक्रिया समय"
+  },
+  "challenge": {
+    "title": "चुनौती",
+    "addressingCrisis": "ग्रामीण स्वास्थ्य सेवा संकट का समाधान",
+    "currentSituation": "वर्तमान स्थिति",
+    "ourSolution": "हमारा समाधान",
+    "problems": {
+      "limitedDoctors": "23 स्वीकृत पदों के लिए केवल 11 डॉक्टर",
+      "villagesWithoutCare": "173 गांव पर्याप्त स्वास्थ्य सेवा के बिना",
+      "longTravelTimes": "बुनियादी चिकित्सा देखभाल के लिए लंबी यात्रा का समय"
+    },
+    "solutions": {
+      "instantTelemedicine": "तत्काल टेलीमेडिसिन परामर्श",
+      "offlineRecords": "ऑफलाइन-सक्षम डिजिटल स्वास्थ्य रिकॉर्ड",
+      "medicineTracking": "रियल-टाइम दवा उपलब्धता ट्रैकिंग"
+    }
+  },
+  "cta": {
+    "title": "ग्रामीण स्वास्थ्य सेवा को बदलने के लिए तैयार हैं?",
+    "description": "हजारों मरीज़ों और स्वास्थ्य सेवा प्रदाताओं में शामिल हों जो पहले से ही RuralCare का उपयोग कर रहे हैं",
+    "downloadApp": "ऐप डाउनलोड करें",
+    "learnMore": "और जानें"
+  },
+  "footer": {
+    "projectTag": "स्मार्ट इंडिया हैकथॉन 2024 प्रोजेक्ट",
+    "tagline": "ग्रामीण नाभा और उससे आगे स्वास्थ्य सेवा लाना"
+  },
+  "notifications": {
+    "title": "सूचनाएं",
+    "markAsRead": "पढ़ा गया मार्क करें",
+    "noNotifications": "कोई सूचना नहीं"
+  },
+  "toasts": {
+    "logoutSuccess": "सफलतापूर्वक लॉग आउट हो गया",
+    "logoutError": "लॉग आउट करने में त्रुटि",
+    "tryAgain": "कृपया पुनः प्रयास करें।",
+    "emergencyInitiated": "आपातकालीन कॉल शुरू की गई",
+    "callingEmergency": "आपातकालीन सेवाओं को कॉल कर रहे हैं..."
+  }
+}
